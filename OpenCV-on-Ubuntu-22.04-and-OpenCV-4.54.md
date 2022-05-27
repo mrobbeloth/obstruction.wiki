@@ -1,0 +1,1 @@
+When running Ubuntu 22.04 and Opencv 4.54, the jar file expects to find libopencv_java454.so. However, /usr/java/jni has libopencv_java454d.so. This seems to be an acknowledged bug on the opencv forums, so create a link from libopencv_java454d.so to libopencv_java454.so using the ln command sudo ln libopencv_java454d.so libopencv_java454.so
